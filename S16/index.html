@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consultora Digital - Inicio</title>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <link rel="stylesheet" href="estilosindex.css" </head>
+
+<body>
+
+  <nav class="blue darken-3">
+    <div class="nav-wrapper container">
+      <a href="#" class="brand-logo">
+        <i class="material-icons left">business</i>
+        Consultora Digital
+      </a>
+      <a href="#" data-target="mobile-nav" class="sidenav-trigger">
+        <i class="material-icons">menu</i>
+      </a>
+      <ul class="right hide-on-med-and-down">
+        <li><a href="#servicios">
+            <i class="material-icons left">work</i>Servicios
+          </a></li>
+        <li><a href="#nosotros">
+            <i class="material-icons left">people</i>Nosotros
+          </a></li>
+        <li><a href="#contacto">
+            <i class="material-icons left">email</i>Contacto
+          </a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <ul class="sidenav" id="mobile-nav">
+    <li><a href="#servicios">
+        <i class="material-icons">work</i>Servicios
+      </a></li>
+    <li><a href="#nosotros">
+        <i class="material-icons">people</i>Nosotros
+      </a></li>
+    <li><a href="#contacto">
+        <i class="material-icons">email</i>Contacto
+      </a></li>
+  </ul>
+
+  <main>
+
+    <section class="hero">
+      <div class="container center-align">
+        <h1 class="animate-on-scroll">Soluciones Digitales Innovadoras</h1>
+        <p class="animate-on-scroll">Transformamos tu negocio con tecnología de vanguardia</p>
+        <a href="#contacto" class="btn-large white blue-text text-darken-3 waves-effect waves-light animate-on-scroll">
+          <i class="material-icons left">rocket_launch</i>
+          Comenzar Ahora
+        </a>
+      </div>
+    </section>
+
+
+    <section id="servicios">
+      <div class="container">
+        <h2 class="section-title">Nuestros Servicios</h2>
+        <div class="row">
+          <div class="col s12 m4">
+            <div class="card service-card z-depth-2">
+              <div class="card-content">
+                <div class="service-icon">
+                  <i class="material-icons">insights</i>
+                </div>
+                <span class="card-title">Análisis de Datos</span>
+                <p>Transformamos datos complejos en insights accionables mediante inteligencia de negocios avanzada y
+                  visualizaciones interactivas.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col s12 m4">
+            <div class="card service-card z-depth-2">
+              <div class="card-content">
+                <div class="service-icon">
+                  <i class="material-icons">code</i>
+                </div>
+                <span class="card-title">Desarrollo Web</span>
+                <p>Creamos aplicaciones web modernas, escalables y seguras utilizando las últimas tecnologías y mejores
+                  prácticas de desarrollo.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col s12 m4">
+            <div class="card service-card z-depth-2">
+              <div class="card-content">
+                <div class="service-icon">
+                  <i class="material-icons">shield</i>
+                </div>
+                <span class="card-title">Ciberseguridad</span>
+                <p>Protegemos tu infraestructura digital con auditorías exhaustivas, análisis de vulnerabilidades y
+                  estrategias de seguridad robustas.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="nosotros" class="about-section">
+      <div class="container">
+        <h2 class="section-title">¿Quiénes Somos?</h2>
+        <div class="about-content">
+          <p class="center-align">
+            Somos una consultora tecnológica líder con más de 10 años de experiencia
+            impulsando la transformación digital de empresas en toda Latinoamérica.
+            Nuestro equipo multidisciplinario combina expertise técnico con visión
+            estratégica para entregar soluciones que generan valor real.
+          </p>
+
+          <div class="row stats-row">
+            <div class="col s12 m3">
+              <div class="stat-item">
+                <span class="stat-number">10+</span>
+                <span class="stat-label">Años de Experiencia</span>
+              </div>
+            </div>
+            <div class="col s12 m3">
+              <div class="stat-item">
+                <span class="stat-number">150+</span>
+                <span class="stat-label">Proyectos Exitosos</span>
+              </div>
+            </div>
+            <div class="col s12 m3">
+              <div class="stat-item">
+                <span class="stat-number">50+</span>
+                <span class="stat-label">Clientes Satisfechos</span>
+              </div>
+            </div>
+            <div class="col s12 m3">
+              <div class="stat-item">
+                <span class="stat-number">30+</span>
+                <span class="stat-label">Especialistas</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="contacto" class="contact-section">
+      <div class="container">
+        <h2 class="section-title">Hablemos de tu Proyecto</h2>
+        <div class="row">
+          <div class="col s12 l8 offset-l2">
+            <div class="contact-form">
+              <form id="contactForm">
+                <div class="row">
+                  <div class="input-field col s12 m6">
+                    <i class="material-icons prefix">person</i>
+                    <input id="nombre" name="nombre" type="text" class="validate" required>
+                    <label for="nombre">Nombre Completo</label>
+                  </div>
+                  <div class="input-field col s12 m6">
+                    <i class="material-icons prefix">business</i>
+                    <input id="empresa" name="empresa" type="text">
+                    <label for="empresa">Empresa</label>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="input-field col s12 m6">
+                    <i class="material-icons prefix">email</i>
+                    <input id="email" name="email" type="email" class="validate" required>
+                    <label for="email">Correo Electrónico</label>
+                  </div>
+                  <div class="input-field col s12 m6">
+                    <i class="material-icons prefix">phone</i>
+                    <input id="telefono" name="telefono" type="tel">
+                    <label for="telefono">Teléfono</label>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="input-field col s12">
+                    <i class="material-icons prefix">message</i>
+                    <textarea id="mensaje" name="mensaje" class="materialize-textarea" required></textarea>
+                    <label for="mensaje">Cuéntanos sobre tu proyecto</label>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col s12 center-align">
+                    <button type="submit" class="btn-large blue darken-2 waves-effect waves-light submit-btn">
+                      <i class="material-icons left">send</i>
+                      Enviar Mensaje
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="page-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col l5 s12">
+          <h5 class="white-text">
+            <i class="material-icons left">business</i>
+            Consultora Digital
+          </h5>
+          <p class="grey-text text-lighten-4">
+            Impulsamos la innovación tecnológica y el crecimiento digital de tu organización.
+          </p>
+          <div class="social-icons">
+            <a href="#" class="white-text">
+              <i class="material-icons">facebook</i>
+            </a>
+            <a href="#" class="white-text">
+              <i class="material-icons">send</i>
+            </a>
+            <a href="#" class="white-text">
+              <i class="material-icons">public</i>
+            </a>
+          </div>
+        </div>
+        <div class="col l3 offset-l1 s12">
+          <h5 class="white-text">Enlaces Rápidos</h5>
+          <ul class="footer-links">
+            <li><a class="grey-text text-lighten-3" href="#servicios">Servicios</a></li>
+            <li><a class="grey-text text-lighten-3" href="#nosotros">Nosotros</a></li>
+            <li><a class="grey-text text-lighten-3" href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col l3 s12">
+          <h5 class="white-text">Contacto</h5>
+          <p class="grey-text text-lighten-4">
+            <i class="material-icons tiny">location_on</i> Ica, Perú<br>
+            <i class="material-icons tiny">phone</i> +51 999 888 777<br>
+            <i class="material-icons tiny">email</i> info@consultora.pe
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-copyright blue darken-4">
+      <div class="container center-align">
+        © 2025 Consultora Digital. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // Inicializar sidenav
+      const sidenav = document.querySelectorAll('.sidenav');
+      M.Sidenav.init(sidenav);
+
+      // Smooth scroll
+      const links = document.querySelectorAll('a[href^="#"]');
+      links.forEach(link => {
+        link.addEventListener('click', function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            // Cerrar sidenav en móviles
+            const instance = M.Sidenav.getInstance(document.querySelector('.sidenav'));
+            if (instance) instance.close();
+          }
+        });
+      });
+
+      // Manejo del formulario
+      const form = document.getElementById('contactForm');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        const nombre = document.getElementById('nombre').value;
+        const email = document.getElementById('email').value;
+        const mensaje = document.getElementById('mensaje').value;
+
+        if (nombre && email && mensaje) {
+          M.toast({
+            html: '<i class="material-icons left">check_circle</i>¡Mensaje enviado! Te contactaremos pronto.',
+            classes: 'rounded green darken-1',
+            displayLength: 4000
+          });
+          form.reset();
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>
